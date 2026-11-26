@@ -528,25 +528,6 @@ section {
     color: var(--white);
 }
 
-.professional-skills {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-}
-
-.professional-skills div {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    padding: 15px;
-    border-radius: 8px;
-    font-size: 12px;
-    color: var(--text);
-}
-
-.professional-skills i {
-    color: var(--coral);
-    margin-right: 8px;
-}
 
 /* PROJECTS */
 .project-container {
