@@ -408,7 +408,7 @@
 </section>
 
 
-<!-- CERTIFICATIONS -->
+<!-- CERTIFICATIONS SECTION -->
 <section class="certifications section" id="certifications">
 
     <div class="section-heading reveal">
@@ -418,7 +418,8 @@
 
     <div class="certificate-container">
 
-        <div class="certificate-card reveal">
+        <div class="certificate-card reveal"
+             onclick="openCertificate('images/ml-certificate.png')">
 
             <div class="certificate-icon">
                 <i class="fa-solid fa-certificate"></i>
@@ -428,27 +429,40 @@
                 <h3>Explore Machine Learning using Python</h3>
                 <p>Infosys Springboard</p>
                 <span>October 2026</span>
+                <small>Click to view certificate</small>
             </div>
-
         </div>
 
-        <div class="certificate-card reveal">
+        <div class="certificate-card reveal"
+             onclick="openCertificate('images/entrepreneurship-certificate.png')">
 
             <div class="certificate-icon">
                 <i class="fa-solid fa-award"></i>
             </div>
 
             <div>
-                <h3>Beginning Your Entrepreneurship Journey (Basic Level)</h3>
-                <p>Skills Development Network, Wadhwani Foundation</p>
+                <h3>Beginning Your Entrepreneurship Journey</h3>
+                <p>Wadhwani Foundation</p>
                 <span>October 2026</span>
+                <small>Click to view certificate</small>
             </div>
-
         </div>
 
     </div>
 
 </section>
+
+<!-- CERTIFICATE POPUP -->
+<div class="certificate-modal" id="certificate-modal">
+
+    <span class="close-certificate"
+          onclick="closeCertificate()">&times;</span>
+
+    <img id="certificate-preview"
+         src=""
+         alt="Certificate Preview">
+
+</div>
 
 <!-- CONTACT -->
 <section class="contact section" id="contact">

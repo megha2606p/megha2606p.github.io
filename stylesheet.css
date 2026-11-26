@@ -957,3 +957,55 @@ section {
 .project-image img {
     object-position: center;
 }
+
+/* CERTIFICATE CLICK EFFECT */
+
+.certificate-card {
+    cursor: pointer;
+}
+
+.certificate-card small {
+    display: block;
+    color: var(--accent);
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* CERTIFICATE MODAL */
+
+.certificate-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.certificate-modal.show {
+    display: flex;
+}
+
+.certificate-modal img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+    background: white;
+    padding: 8px;
+}
+
+.close-certificate {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 42px;
+    color: white;
+    cursor: pointer;
+}
+
+.close-certificate:hover {
+    color: var(--coral);
+}

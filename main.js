@@ -227,3 +227,40 @@ contactForm.addEventListener("submit", function(event) {
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+/* CERTIFICATE IMAGE POPUP */
+
+function openCertificate(imagePath) {
+
+    const modal = document.getElementById("certificate-modal");
+    const preview = document.getElementById("certificate-preview");
+
+    preview.src = imagePath;
+    modal.classList.add("show");
+
+}
+
+function closeCertificate() {
+
+    const modal = document.getElementById("certificate-modal");
+
+    modal.classList.remove("show");
+
+}
+
+// Close popup when clicking outside image
+document.getElementById("certificate-modal").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeCertificate();
+    }
+
+});
+
+// Close using Escape key
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeCertificate();
+    }
+
+});
